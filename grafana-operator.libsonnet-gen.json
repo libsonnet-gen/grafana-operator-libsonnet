@@ -1,0 +1,10 @@
+{
+  "description": "grafana-operator jsonnet library",
+  "groups": "integreatly.org",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/grafana-operator/grafana-operator",
+    "crdPath": "deploy/kustomize/base",
+    "versionLimit": 4
+  }
+}
